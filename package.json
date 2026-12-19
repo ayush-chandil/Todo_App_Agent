@@ -1,0 +1,25 @@
+{
+  "name": "ai_todo_app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "generate": "drizzle-kit generate",
+    "migrate": "drizzle-kit migrate",
+    "studio": "drizzle-kit studio"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "drizzle-kit": "^1.0.0-rc.6",
+    "tsx": "^4.23.16"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "drizzle-orm": "^1.0.0-rc.6",
+    "openai": "^7.79.0",
+    "postgres": "^4.3.0",
+    "readline-sync": "^1.4.10"
+  }
+}
